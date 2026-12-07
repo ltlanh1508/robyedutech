@@ -1882,6 +1882,33 @@
     .roby-activity-gallery .top-video-media video{width:100%;height:100%;max-height:none;object-fit:contain}
     @media(max-width:1000px){.roby-activity-gallery .top-videos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:640px){.roby-activity-gallery .top-videos-grid{grid-template-columns:1fr;gap:16px}}
+
+    /* ROBY homepage information hierarchy */
+    .roby-intro-new{padding:52px 0 42px;background:linear-gradient(135deg,#f2f7ff,#fff)}
+    .roby-intro-new h1{font-size:clamp(30px,4vw,52px);line-height:1.12;color:var(--blue);margin:10px 0 16px}
+    .roby-intro-new .about-copy>p{max-width:900px}
+    .roby-intro-new .feature-grid{margin-top:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+    .roby-quick-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 0}
+    .roby-quick-links a{display:block;border:1px solid #dce7f5;background:white;border-radius:16px;padding:18px;color:var(--blue);text-decoration:none;box-shadow:0 5px 20px rgba(3,43,136,.05)}
+    .roby-quick-links a:hover,.roby-quick-links a:focus-visible{border-color:var(--blue)}
+    .roby-quick-links strong,.roby-quick-links span{display:block}
+    .roby-quick-links strong{font-size:20px;margin-bottom:5px}
+    .roby-quick-links span{font-size:15px;color:var(--muted)}
+    #doi-ngu.team-section{padding:48px 0}
+    #doi-ngu .team-poster{position:static}
+    .roby-credential-highlight{padding:15px 16px;border-left:4px solid #fb9807;background:#f3f7fc;border-radius:8px;margin-bottom:16px}
+    .roby-credential-highlight strong,.roby-credential-highlight span{display:block}
+    .roby-credential-highlight span{color:var(--muted);margin-top:5px}
+    .roby-team-details{margin-top:12px}
+    .roby-team-details summary{cursor:pointer;color:var(--blue);font-weight:700;padding:12px 0}
+    .roby-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .roby-photo-grid figure{margin:0;background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+    .roby-photo-grid a{display:block;overflow:hidden;background:#eef3f9}
+    .roby-photo-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+    .roby-photo-grid figcaption{padding:12px 14px;font-weight:700;color:var(--blue)}
+    #gioi-thieu,#doi-ngu,#chuong-trinh-hoc,#hoat-dong,#video,#thoi-gian,#lien-he,#tin-hoc-ai{scroll-margin-top:100px}
+    @media(max-width:900px){.roby-intro-new .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roby-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.roby-intro-new{padding:32px 0}.roby-quick-links{grid-template-columns:1fr;gap:10px}.roby-quick-links a{padding:13px}.roby-intro-new .feature-grid{grid-template-columns:1fr}.roby-photo-grid{grid-template-columns:1fr}#doi-ngu.team-section{padding:32px 0}}
 </style>
 
   <!-- Google Analytics 4 (ROBY)
@@ -1924,10 +1951,10 @@
     <button class="menu-btn" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
 
     <nav class="nav" aria-label="Menu chính">
-      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#doi-ngu">Chuyên môn</a>
       <a href="#chuong-trinh-hoc">Chương trình</a>
-      <a href="#doi-ngu">Đội ngũ</a>
-      <a href="#video">Video</a>
+      <a href="#hoat-dong">Hoạt động</a>
+      <a href="#thoi-gian">Lịch học</a>
       <a href="#lien-he">Liên hệ</a>
       <a class="nav-cta" href="https://zalo.me/0797039979" target="_blank" rel="noopener">Đăng ký ngay</a>
     </nav>
@@ -1936,192 +1963,56 @@
 
 <main id="top">
 
-  <section class="activity-slider" aria-label="Hoạt động nổi bật tại ROBY">
-    <div class="slider-shell" id="robyActivitySlider">
-
-      <article class="slide active">
-        <img src="slider-roby-20261207-2930.jpg" alt="Toàn cảnh lớp học Tin học tại ROBY" fetchpriority="high">
-        <div class="slide-content">
-          <span class="slide-kicker">Hình ảnh thực tế tại ROBY</span>
-          <h2>Không gian học tập gần gũi, sáng tạo và thân thiện</h2>
-          <p>ROBY xây dựng môi trường học tập nhẹ nhàng, giúp các em tự tin tham gia hoạt động, tương tác và khám phá công nghệ.</p>
-          <a class="btn btn-primary" href="#chuong-trinh-hoc">Xem chương trình</a>
-        </div>
-      </article>
-
-      <article class="slide">
-        <img src="slider-roby-20261207-3268.jpg" alt="Học viên thực hành máy tính tại ROBY" loading="lazy">
-        <div class="slide-content">
-          <span class="slide-kicker">Học mà chơi</span>
-          <h2>Thực hành Tin học – làm chủ máy tính từ sớm</h2>
-          <p>Các em trực tiếp thao tác trên máy tính, rèn luyện kỹ năng Tin học và tự tin khám phá công nghệ.</p>
-          <a class="btn btn-primary" href="#video">Xem video hoạt động</a>
-        </div>
-      </article>
-
-      <article class="slide">
-        <img src="slider-roby-20261207-4686.jpg" alt="Học viên thực hành lắp ráp robot tại ROBY" loading="lazy">
-        <div class="slide-content">
-          <span class="slide-kicker">Thực hành trực tiếp</span>
-          <h2>Tự tay lắp ráp mô hình – phát triển tư duy và kỹ năng</h2>
-          <p>ROBY chú trọng trải nghiệm thực tế, để mỗi buổi học đều có hoạt động thao tác, quan sát và tạo ra sản phẩm.</p>
-          <a class="btn btn-primary" href="#chuong-trinh-hoc">Khám phá nội dung học</a>
-        </div>
-      </article>
-
-      <article class="slide">
-        <img src="slider-roby-20261207-4658.jpg" alt="Học viên sử dụng máy tính bảng trong buổi Robotics" loading="lazy">
-        <div class="slide-content">
-          <span class="slide-kicker">Đồng hành cùng học sinh</span>
-          <h2>Khám phá lập trình và điều khiển robot</h2>
-          <p>Từ phần khởi động đến phần thực hành, các em luôn được hỗ trợ để hiểu bài, hứng thú hơn và mạnh dạn thể hiện bản thân.</p>
-          <a class="btn btn-primary" href="https://zalo.me/0797039979" target="_blank" rel="noopener">Liên hệ tư vấn</a>
-        </div>
-      </article>
-
-      <article class="slide">
-        <img src="slider-roby-20261207-4688.jpg" alt="Hoạt động lắp ráp robot theo nhóm tại ROBY" loading="lazy">
-        <div class="slide-content">
-          <span class="slide-kicker">Robot • STEM • Sáng tạo</span>
-          <h2>Khơi gợi đam mê công nghệ qua những trải nghiệm gần gũi</h2>
-          <p>Không gian ROBY kết hợp trình chiếu, mô hình thực tế và hoạt động nhóm để giúp trẻ học dễ hiểu và nhớ lâu hơn.</p>
-          <a class="btn btn-primary" href="#lien-he">Đăng ký ngay</a>
-        </div>
-      </article>
-
-
-
-      <article class="slide">
-        <img src="slider-doi-ngu-chuyen-mon-roby.png" alt="Giới thiệu đội ngũ chuyên môn tại ROBY" loading="lazy">
-        <div class="slide-content">
-          <span class="slide-kicker">Đội ngũ chuyên môn</span>
-          <h2>Giảng viên chuyên môn đồng hành cùng phụ huynh và học sinh</h2>
-          <p>ROBY được định hướng bởi đội ngũ chuyên môn trong lĩnh vực Công nghệ thông tin, AI, Robotics và STEM, chú trọng học qua thực hành và phát triển tư duy sáng tạo cho trẻ.</p>
-          <a class="btn btn-primary" href="#doi-ngu">Xem đội ngũ</a>
-        </div>
-      </article>
-
-      <article class="slide">
-        <img src="slider-tin-hoc-ai-thieu-nhi-roby.png" alt="Chương trình Tin học và AI cho thiếu nhi tại ROBY" loading="lazy">
-        <div class="slide-content">
-          <span class="slide-kicker">Chương trình nổi bật</span>
-          <h2>Tin học và AI cho thiếu nhi – làm chủ công nghệ từ sớm</h2>
-          <p>Chương trình dành cho học sinh từ 7 tuổi trở lên, giúp trẻ làm quen máy tính, ứng dụng Word, PowerPoint và sử dụng AI an toàn, hiệu quả trong học tập.</p>
-          <a class="btn btn-primary" href="#tin-hoc-ai">Xem chương trình</a>
-        </div>
-      </article>
-
-      <button class="slider-arrow slider-prev" type="button" aria-label="Ảnh trước">‹</button>
-      <button class="slider-arrow slider-next" type="button" aria-label="Ảnh tiếp theo">›</button>
-
-      <div class="slider-dots" aria-label="Điều hướng ảnh">
-        <button class="slider-dot active" type="button" aria-label="Ảnh 1"></button>
-        <button class="slider-dot" type="button" aria-label="Ảnh 2"></button>
-        <button class="slider-dot" type="button" aria-label="Ảnh 3"></button>
-        <button class="slider-dot" type="button" aria-label="Ảnh 4"></button>
-        <button class="slider-dot" type="button" aria-label="Ảnh 5"></button>
-        <button class="slider-dot" type="button" aria-label="Ảnh 6"></button>
-        <button class="slider-dot" type="button" aria-label="Ảnh 7"></button>
-      </div>
-    </div>
-  </section>
-
-
-
-  <section class="featured-ai" id="tin-hoc-ai">
+  <section class="section roby-intro-new" id="gioi-thieu">
     <div class="container">
-      <div class="featured-ai-grid">
-        <div class="featured-ai-poster">
-          <img src="tin-hoc-ai-thieu-nhi-roby.jpg" alt="Tin học và AI cho thiếu nhi tại ROBY Education & Technology" loading="lazy">
+      <div class="about-copy">
+        <span class="eyebrow">ROBY Education &amp; Technology</span>
+        <h1>Giáo dục công nghệ – nền tảng cho tương lai</h1>
+
+        <p>
+          <strong>ROBY Education & Technology</strong> hướng tới việc giúp học sinh
+          phát triển tư duy, kỹ năng và khả năng ứng dụng công nghệ thông qua các
+          chương trình học trực quan, dễ tiếp cận và có hoạt động thực hành.
+        </p>
+
+        <p>
+          Bên cạnh các lớp công nghệ, ROBY còn tổ chức các chương trình rèn chữ đẹp,
+          kỹ năng tiền tiểu học và hỗ trợ học tập phù hợp với nhiều độ tuổi.
+        </p>
+
+        <div class="roby-quick-links" aria-label="Khám phá ROBY">
+          <a href="#doi-ngu"><strong>01 · Uy tín chuyên môn</strong><span>Tìm hiểu giảng viên và định hướng giáo dục</span></a>
+          <a href="#chuong-trinh-hoc"><strong>02 · Chương trình học</strong><span>6 chương trình theo độ tuổi và năng lực</span></a>
+          <a href="#hoat-dong"><strong>03 · Hoạt động thực tế</strong><span>Hình ảnh, video và trải nghiệm học viên</span></a>
         </div>
-        <article class="featured-ai-content">
-          <span class="eyebrow">Chương trình nổi bật</span>
-          <h2>TIN HỌC VÀ AI CHO THIẾU NHI</h2>
-          <p class="featured-ai-lead">Giúp trẻ làm chủ máy tính, sử dụng công nghệ hiệu quả và bước đầu tiếp cận trí tuệ nhân tạo theo hướng an toàn, có trách nhiệm.</p>
-
-          <div class="featured-ai-badges">
-            <span class="featured-ai-badge">Từ 7 tuổi trở lên</span>
-            <span class="featured-ai-badge">Lộ trình 03 tháng</span>
-            <span class="featured-ai-badge">90 phút / buổi</span>
-            <span class="featured-ai-badge">Tối đa 05 học sinh / lớp</span>
+        <div class="feature-grid">
+          <div class="feature">
+            <strong>AI • Robotics • AIoT</strong>
+            <span>Khơi gợi tư duy công nghệ và khả năng giải quyết vấn đề.</span>
           </div>
-
-          <div class="featured-ai-section">
-            <h3>1. Nội dung học</h3>
-            <div class="featured-ai-columns">
-              <div class="featured-ai-box"><strong>💻 Tin học căn bản</strong><ul><li>Làm quen Windows, chuột và bàn phím.</li><li>Luyện gõ 10 ngón.</li><li>Quản lý tệp và thư mục.</li><li>Hình thành thói quen sử dụng máy tính đúng cách.</li></ul></div>
-              <div class="featured-ai-box"><strong>📚 Tin học ứng dụng</strong><ul><li>Soạn thảo và trình bày văn bản bằng Word.</li><li>Thiết kế bài trình chiếu bằng PowerPoint.</li><li>Tìm kiếm thông tin trên Internet.</li><li>Nhận biết và phòng tránh nguy cơ trên môi trường mạng.</li></ul></div>
-              <div class="featured-ai-box"><strong>🤖 AI cơ bản</strong><ul><li>Khám phá AI và các ứng dụng gần gũi.</li><li>Biết đặt câu hỏi hiệu quả cho AI.</li><li>Dùng AI hỗ trợ tìm hiểu và ôn tập.</li><li>Biết kiểm tra thông tin và sử dụng AI có trách nhiệm.</li></ul></div>
-            </div>
+          <div class="feature">
+            <strong>STEAM • Tin học</strong>
+            <span>Học qua hoạt động, dự án nhỏ và sản phẩm thực tế.</span>
           </div>
-
-          <div class="featured-ai-section">
-            <h3>2. Điểm nổi bật tại ROBY</h3>
-            <ul class="featured-ai-list">
-              <li><strong>Mỗi lớp tối đa 05 học sinh</strong> để tăng thời gian thực hành và hỗ trợ sát hơn.</li>
-              <li>Chương trình được hướng dẫn bởi <strong>giảng viên có trình độ Tiến sĩ chuyên ngành Công nghệ thông tin</strong>, đang công tác tại Đại học Quốc gia TP.HCM.</li>
-              <li>Phù hợp cả với học sinh chưa từng sử dụng máy tính.</li>
-              <li>AI được tiếp cận theo hướng an toàn, đúng độ tuổi và có giáo viên hướng dẫn.</li>
-              <li>Học sinh có sản phẩm thực hành: văn bản, bài trình chiếu và dự án học tập đơn giản.</li>
-            </ul>
+          <div class="feature">
+            <strong>Rèn chữ đẹp</strong>
+            <span>Rèn tư thế, cách cầm bút, nét chữ và sự tập trung.</span>
           </div>
-
-          <div class="featured-ai-section">
-            <h3>3. Lộ trình 03 tháng</h3>
-            <div class="featured-ai-roadmap">
-              <div class="featured-ai-month"><strong>Tháng 1</strong><span>Làm chủ máy tính, Windows, chuột, bàn phím, luyện gõ và quản lý tệp.</span></div>
-              <div class="featured-ai-month"><strong>Tháng 2</strong><span>Word, PowerPoint, tìm kiếm thông tin và Internet an toàn.</span></div>
-              <div class="featured-ai-month"><strong>Tháng 3</strong><span>AI cơ bản, ứng dụng AI hỗ trợ học tập và thực hiện dự án cuối chương trình.</span></div>
-            </div>
+          <div class="feature">
+            <strong>Kỹ năng tiền tiểu học</strong>
+            <span>Giúp trẻ tự tin và sẵn sàng hơn trước khi vào lớp 1.</span>
           </div>
-
-          <div class="featured-ai-section">
-            <h3>4. Thông tin chương trình</h3>
-            <div class="featured-ai-info">
-              <div><strong>Đối tượng</strong><span>Học sinh từ 7 tuổi trở lên</span></div>
-              <div><strong>Đầu vào</strong><span>Không yêu cầu kiến thức tin học</span></div>
-              <div><strong>Thời gian</strong><span>03 tháng</span></div>
-              <div><strong>Thời lượng</strong><span>90 phút / buổi</span></div>
-              <div><strong>Sĩ số</strong><span>Tối đa 05 học sinh / lớp</span></div>
-              <div><strong>Phương pháp</strong><span>Học qua thực hành – Học mà chơi – Khuyến khích sáng tạo</span></div>
-              <div><strong>Thứ Năm</strong><span>18:00 – 19:30</span></div>
-              <div><strong>Thứ Bảy</strong><span>16:00 – 17:30</span></div>
-            </div>
-          </div>
-
-          <div class="featured-ai-section">
-            <h3>5. Kết quả mong đợi</h3>
-            <ul class="featured-ai-list">
-              <li>Tự tin sử dụng máy tính phục vụ học tập.</li>
-              <li>Thực hiện các thao tác cơ bản trên Windows.</li>
-              <li>Soạn thảo văn bản và tạo bài trình chiếu đơn giản.</li>
-              <li>Tìm kiếm thông tin và nhận biết nguyên tắc an toàn Internet.</li>
-              <li>Biết sử dụng AI có hướng dẫn để tìm hiểu và ôn tập kiến thức.</li>
-              <li>Hoàn thành sản phẩm thực hành cá nhân.</li>
-            </ul>
-          </div>
-
-          <div class="featured-ai-cta">
-            <h3>Mỗi lớp chỉ 05 học sinh</h3>
-            <p>Liên hệ ROBY để được tư vấn chương trình và giữ chỗ phù hợp.</p>
-            <div class="hero-actions" style="margin-bottom:0">
-              <a class="btn btn-outline" href="https://zalo.me/0797039979" target="_blank" rel="noopener">Đăng ký qua Zalo</a>
-              <a class="btn btn-orange" href="tel:0797039979">Gọi 0797 039 979</a>
-            </div>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-
-  
   <section class="team-section" id="doi-ngu">
     <div class="container">
 
       <div class="team-intro">
         <span class="eyebrow">Đội ngũ chuyên môn</span>
-        <h2>GIẢNG VIÊN CHUYÊN MÔN TẠI ROBY</h2>
+        <h2>UY TÍN &amp; ĐỘI NGŨ CHUYÊN MÔN</h2>
         <p>
           ROBY hướng đến xây dựng môi trường giáo dục công nghệ có nền tảng chuyên môn,
           học qua thực hành và đồng hành sát với từng học sinh.
@@ -2152,7 +2043,10 @@
             <span class="team-badge">IoT • Công nghệ ứng dụng</span>
           </div>
 
-          <div class="team-grid">
+          <div class="roby-credential-highlight"><strong>Nguyên Trưởng Khoa Công nghệ thông tin – Trường Đại học Công nghệ Đồng Nai</strong><span>Nguyên Giám đốc, đồng sáng lập Trung tâm AIBOT.</span></div>
+          <details class="roby-team-details">
+            <summary>Xem hồ sơ học thuật, kinh nghiệm và định hướng giáo dục</summary>
+            <div class="team-grid">
 
             <div class="team-box">
               <h3>🎓 Trình độ học vấn</h3>
@@ -2242,6 +2136,7 @@
             <strong>– TS. Lê Thanh Lành</strong>
           </div>
 
+          </details>
           <div class="hero-actions" style="margin-top:22px;margin-bottom:0">
             <a class="btn btn-primary" href="#chuong-trinh-hoc">Xem chương trình tại ROBY</a>
             <a class="btn btn-outline" href="https://zalo.me/0797039979" target="_blank" rel="noopener">Liên hệ tư vấn</a>
@@ -2253,110 +2148,7 @@
     </div>
   </section>
 
-
-  <section class="top-videos roby-activity-gallery" aria-label="Video nổi bật ROBY">
-    <div class="container">
-      <div class="top-videos-head">
-        <span class="eyebrow">Video nổi bật</span>
-        <h2>Khám phá ROBY qua hình ảnh thực tế</h2>
-        <p>Khám phá từng mảng hoạt động và chương trình học tại ROBY qua các video trải nghiệm thực tế.</p>
-      </div>
-      <div class="top-videos-grid">
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-gioi-thieu-roby-moi.jpg">
-              <source src="video-gioi-thieu-roby-moi.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>Giới thiệu ROBY Education &amp; Technology</h3>
-            <p>Khám phá không gian học tập và thương hiệu ROBY.</p>
-          </div>
-        </article>
-
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-robotics-20261207.jpg">
-              <source src="video-robotics-20261207.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>Robotics – Lắp ráp và điều khiển</h3>
-            <p>Học viên thực hành lắp ráp mô hình và điều khiển robot.</p>
-          </div>
-        </article>
-
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-tin-hoc-20261207.jpg">
-              <source src="video-tin-hoc-20261207.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>Tin học – Thực hành máy tính</h3>
-            <p>Học viên trực tiếp thực hành kỹ năng Tin học.</p>
-          </div>
-        </article>
-
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-lap-trinh.jpg">
-              <source src="video-lap-trinh.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>Lập trình – Tư duy sáng tạo</h3>
-            <p>Khám phá chương trình lập trình dành cho học sinh.</p>
-          </div>
-        </article>
-
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-aiot.jpg">
-              <source src="video-aiot.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>AI – STEM – AIoT</h3>
-            <p>Trải nghiệm công nghệ, cảm biến và ứng dụng AIoT.</p>
-          </div>
-        </article>
-
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-ren-chu.jpg">
-              <source src="video-ren-chu.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>Rèn chữ – Tiền tiểu học</h3>
-            <p>Rèn luyện kỹ năng nền tảng trước khi vào lớp 1.</p>
-          </div>
-        </article>
-
-        <article class="top-video-card">
-          <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-workshop-roby-20261207.jpg">
-              <source src="video-workshop-roby-20261207.mp4" type="video/mp4">
-              Trình duyệt của bạn không hỗ trợ phát video.
-            </video>
-          </div>
-          <div class="top-video-copy">
-            <h3>Workshop – Sự kiện</h3>
-            <p>Những khoảnh khắc trải nghiệm thực tế cùng ROBY.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-<section class="section section-soft" id="chuong-trinh-hoc">
+  <section class="section section-soft" id="chuong-trinh-hoc">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Chương trình ROBY</span>
@@ -2860,50 +2652,300 @@
     </div>
   </section>
 
-
-
-  <section class="section" id="gioi-thieu">
+  <section class="featured-ai" id="tin-hoc-ai">
     <div class="container">
-      <div class="about-copy">
-        <span class="eyebrow">Về ROBY</span>
-        <h2>Một môi trường học tập hiện đại, rõ mục tiêu và chú trọng thực hành.</h2>
-
-        <p>
-          <strong>ROBY Education & Technology</strong> hướng tới việc giúp học sinh
-          phát triển tư duy, kỹ năng và khả năng ứng dụng công nghệ thông qua các
-          chương trình học trực quan, dễ tiếp cận và có hoạt động thực hành.
-        </p>
-
-        <p>
-          Bên cạnh các lớp công nghệ, ROBY còn tổ chức các chương trình rèn chữ đẹp,
-          kỹ năng tiền tiểu học và hỗ trợ học tập phù hợp với nhiều độ tuổi.
-        </p>
-
-        <div class="feature-grid">
-          <div class="feature">
-            <strong>AI • Robotics • AIoT</strong>
-            <span>Khơi gợi tư duy công nghệ và khả năng giải quyết vấn đề.</span>
-          </div>
-          <div class="feature">
-            <strong>STEAM • Tin học</strong>
-            <span>Học qua hoạt động, dự án nhỏ và sản phẩm thực tế.</span>
-          </div>
-          <div class="feature">
-            <strong>Rèn chữ đẹp</strong>
-            <span>Rèn tư thế, cách cầm bút, nét chữ và sự tập trung.</span>
-          </div>
-          <div class="feature">
-            <strong>Kỹ năng tiền tiểu học</strong>
-            <span>Giúp trẻ tự tin và sẵn sàng hơn trước khi vào lớp 1.</span>
-          </div>
+      <div class="featured-ai-grid">
+        <div class="featured-ai-poster">
+          <img src="tin-hoc-ai-thieu-nhi-roby.jpg" alt="Tin học và AI cho thiếu nhi tại ROBY Education & Technology" loading="lazy">
         </div>
+        <article class="featured-ai-content">
+          <span class="eyebrow">Chương trình nổi bật</span>
+          <h2>TIN HỌC VÀ AI CHO THIẾU NHI</h2>
+          <p class="featured-ai-lead">Giúp trẻ làm chủ máy tính, sử dụng công nghệ hiệu quả và bước đầu tiếp cận trí tuệ nhân tạo theo hướng an toàn, có trách nhiệm.</p>
+
+          <div class="featured-ai-badges">
+            <span class="featured-ai-badge">Từ 7 tuổi trở lên</span>
+            <span class="featured-ai-badge">Lộ trình 03 tháng</span>
+            <span class="featured-ai-badge">90 phút / buổi</span>
+            <span class="featured-ai-badge">Tối đa 05 học sinh / lớp</span>
+          </div>
+
+          <div class="featured-ai-section">
+            <h3>1. Nội dung học</h3>
+            <div class="featured-ai-columns">
+              <div class="featured-ai-box"><strong>💻 Tin học căn bản</strong><ul><li>Làm quen Windows, chuột và bàn phím.</li><li>Luyện gõ 10 ngón.</li><li>Quản lý tệp và thư mục.</li><li>Hình thành thói quen sử dụng máy tính đúng cách.</li></ul></div>
+              <div class="featured-ai-box"><strong>📚 Tin học ứng dụng</strong><ul><li>Soạn thảo và trình bày văn bản bằng Word.</li><li>Thiết kế bài trình chiếu bằng PowerPoint.</li><li>Tìm kiếm thông tin trên Internet.</li><li>Nhận biết và phòng tránh nguy cơ trên môi trường mạng.</li></ul></div>
+              <div class="featured-ai-box"><strong>🤖 AI cơ bản</strong><ul><li>Khám phá AI và các ứng dụng gần gũi.</li><li>Biết đặt câu hỏi hiệu quả cho AI.</li><li>Dùng AI hỗ trợ tìm hiểu và ôn tập.</li><li>Biết kiểm tra thông tin và sử dụng AI có trách nhiệm.</li></ul></div>
+            </div>
+          </div>
+
+          <div class="featured-ai-section">
+            <h3>2. Điểm nổi bật tại ROBY</h3>
+            <ul class="featured-ai-list">
+              <li><strong>Mỗi lớp tối đa 05 học sinh</strong> để tăng thời gian thực hành và hỗ trợ sát hơn.</li>
+              <li>Chương trình được hướng dẫn bởi <strong>giảng viên có trình độ Tiến sĩ chuyên ngành Công nghệ thông tin</strong>, đang công tác tại Đại học Quốc gia TP.HCM.</li>
+              <li>Phù hợp cả với học sinh chưa từng sử dụng máy tính.</li>
+              <li>AI được tiếp cận theo hướng an toàn, đúng độ tuổi và có giáo viên hướng dẫn.</li>
+              <li>Học sinh có sản phẩm thực hành: văn bản, bài trình chiếu và dự án học tập đơn giản.</li>
+            </ul>
+          </div>
+
+          <div class="featured-ai-section">
+            <h3>3. Lộ trình 03 tháng</h3>
+            <div class="featured-ai-roadmap">
+              <div class="featured-ai-month"><strong>Tháng 1</strong><span>Làm chủ máy tính, Windows, chuột, bàn phím, luyện gõ và quản lý tệp.</span></div>
+              <div class="featured-ai-month"><strong>Tháng 2</strong><span>Word, PowerPoint, tìm kiếm thông tin và Internet an toàn.</span></div>
+              <div class="featured-ai-month"><strong>Tháng 3</strong><span>AI cơ bản, ứng dụng AI hỗ trợ học tập và thực hiện dự án cuối chương trình.</span></div>
+            </div>
+          </div>
+
+          <div class="featured-ai-section">
+            <h3>4. Thông tin chương trình</h3>
+            <div class="featured-ai-info">
+              <div><strong>Đối tượng</strong><span>Học sinh từ 7 tuổi trở lên</span></div>
+              <div><strong>Đầu vào</strong><span>Không yêu cầu kiến thức tin học</span></div>
+              <div><strong>Thời gian</strong><span>03 tháng</span></div>
+              <div><strong>Thời lượng</strong><span>90 phút / buổi</span></div>
+              <div><strong>Sĩ số</strong><span>Tối đa 05 học sinh / lớp</span></div>
+              <div><strong>Phương pháp</strong><span>Học qua thực hành – Học mà chơi – Khuyến khích sáng tạo</span></div>
+              <div><strong>Thứ Năm</strong><span>18:00 – 19:30</span></div>
+              <div><strong>Thứ Bảy</strong><span>16:00 – 17:30</span></div>
+            </div>
+          </div>
+
+          <div class="featured-ai-section">
+            <h3>5. Kết quả mong đợi</h3>
+            <ul class="featured-ai-list">
+              <li>Tự tin sử dụng máy tính phục vụ học tập.</li>
+              <li>Thực hiện các thao tác cơ bản trên Windows.</li>
+              <li>Soạn thảo văn bản và tạo bài trình chiếu đơn giản.</li>
+              <li>Tìm kiếm thông tin và nhận biết nguyên tắc an toàn Internet.</li>
+              <li>Biết sử dụng AI có hướng dẫn để tìm hiểu và ôn tập kiến thức.</li>
+              <li>Hoàn thành sản phẩm thực hành cá nhân.</li>
+            </ul>
+          </div>
+
+          <div class="featured-ai-cta">
+            <h3>Mỗi lớp chỉ 05 học sinh</h3>
+            <p>Liên hệ ROBY để được tư vấn chương trình và giữ chỗ phù hợp.</p>
+            <div class="hero-actions" style="margin-bottom:0">
+              <a class="btn btn-outline" href="https://zalo.me/0797039979" target="_blank" rel="noopener">Đăng ký qua Zalo</a>
+              <a class="btn btn-orange" href="tel:0797039979">Gọi 0797 039 979</a>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
+  <section class="section section-soft roby-photo-section" id="hoat-dong">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Học qua trải nghiệm</span>
+        <h2>HÌNH ẢNH HOẠT ĐỘNG THỰC TẾ</h2>
+        <p>Những khoảnh khắc học tập và thực hành tại ROBY.</p>
+      </div>
+      <div class="roby-photo-grid">
+        <figure><a href="slider-roby-20261207-2930.jpg" target="_blank" rel="noopener"><img src="slider-roby-20261207-2930.jpg" alt="Không gian lớp học Tin học tại ROBY" loading="lazy" decoding="async"></a><figcaption>Không gian lớp học Tin học tại ROBY</figcaption></figure>
+        <figure><a href="slider-roby-20261207-3268.jpg" target="_blank" rel="noopener"><img src="slider-roby-20261207-3268.jpg" alt="Học viên thực hành Tin học" loading="lazy" decoding="async"></a><figcaption>Học viên thực hành Tin học</figcaption></figure>
+        <figure><a href="slider-roby-20261207-4686.jpg" target="_blank" rel="noopener"><img src="slider-roby-20261207-4686.jpg" alt="Thực hành lắp ráp robot" loading="lazy" decoding="async"></a><figcaption>Thực hành lắp ráp robot</figcaption></figure>
+        <figure><a href="slider-roby-20261207-4658.jpg" target="_blank" rel="noopener"><img src="slider-roby-20261207-4658.jpg" alt="Trải nghiệm điều khiển robot" loading="lazy" decoding="async"></a><figcaption>Trải nghiệm điều khiển robot</figcaption></figure>
+        <figure><a href="slider-roby-20261207-4688.jpg" target="_blank" rel="noopener"><img src="slider-roby-20261207-4688.jpg" alt="Hoạt động Robotics theo nhóm" loading="lazy" decoding="async"></a><figcaption>Hoạt động Robotics theo nhóm</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-  
-  
+  <section class="activity-slider" aria-label="Hoạt động nổi bật tại ROBY">
+    <div class="slider-shell" id="robyActivitySlider">
+
+      <article class="slide active">
+        <img src="slider-roby-20261207-2930.jpg" alt="Toàn cảnh lớp học Tin học tại ROBY" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Hình ảnh thực tế tại ROBY</span>
+          <h2>Không gian học tập gần gũi, sáng tạo và thân thiện</h2>
+          <p>ROBY xây dựng môi trường học tập nhẹ nhàng, giúp các em tự tin tham gia hoạt động, tương tác và khám phá công nghệ.</p>
+          <a class="btn btn-primary" href="#chuong-trinh-hoc">Xem chương trình</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="slider-roby-20261207-3268.jpg" alt="Học viên thực hành máy tính tại ROBY" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Học mà chơi</span>
+          <h2>Thực hành Tin học – làm chủ máy tính từ sớm</h2>
+          <p>Các em trực tiếp thao tác trên máy tính, rèn luyện kỹ năng Tin học và tự tin khám phá công nghệ.</p>
+          <a class="btn btn-primary" href="#video">Xem video hoạt động</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="slider-roby-20261207-4686.jpg" alt="Học viên thực hành lắp ráp robot tại ROBY" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Thực hành trực tiếp</span>
+          <h2>Tự tay lắp ráp mô hình – phát triển tư duy và kỹ năng</h2>
+          <p>ROBY chú trọng trải nghiệm thực tế, để mỗi buổi học đều có hoạt động thao tác, quan sát và tạo ra sản phẩm.</p>
+          <a class="btn btn-primary" href="#chuong-trinh-hoc">Khám phá nội dung học</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="slider-roby-20261207-4658.jpg" alt="Học viên sử dụng máy tính bảng trong buổi Robotics" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Đồng hành cùng học sinh</span>
+          <h2>Khám phá lập trình và điều khiển robot</h2>
+          <p>Từ phần khởi động đến phần thực hành, các em luôn được hỗ trợ để hiểu bài, hứng thú hơn và mạnh dạn thể hiện bản thân.</p>
+          <a class="btn btn-primary" href="https://zalo.me/0797039979" target="_blank" rel="noopener">Liên hệ tư vấn</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="slider-roby-20261207-4688.jpg" alt="Hoạt động lắp ráp robot theo nhóm tại ROBY" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Robot • STEM • Sáng tạo</span>
+          <h2>Khơi gợi đam mê công nghệ qua những trải nghiệm gần gũi</h2>
+          <p>Không gian ROBY kết hợp trình chiếu, mô hình thực tế và hoạt động nhóm để giúp trẻ học dễ hiểu và nhớ lâu hơn.</p>
+          <a class="btn btn-primary" href="#lien-he">Đăng ký ngay</a>
+        </div>
+      </article>
+
+
+
+      <article class="slide">
+        <img src="slider-doi-ngu-chuyen-mon-roby.png" alt="Giới thiệu đội ngũ chuyên môn tại ROBY" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Đội ngũ chuyên môn</span>
+          <h2>Giảng viên chuyên môn đồng hành cùng phụ huynh và học sinh</h2>
+          <p>ROBY được định hướng bởi đội ngũ chuyên môn trong lĩnh vực Công nghệ thông tin, AI, Robotics và STEM, chú trọng học qua thực hành và phát triển tư duy sáng tạo cho trẻ.</p>
+          <a class="btn btn-primary" href="#doi-ngu">Xem đội ngũ</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="slider-tin-hoc-ai-thieu-nhi-roby.png" alt="Chương trình Tin học và AI cho thiếu nhi tại ROBY" loading="lazy">
+        <div class="slide-content">
+          <span class="slide-kicker">Chương trình nổi bật</span>
+          <h2>Tin học và AI cho thiếu nhi – làm chủ công nghệ từ sớm</h2>
+          <p>Chương trình dành cho học sinh từ 7 tuổi trở lên, giúp trẻ làm quen máy tính, ứng dụng Word, PowerPoint và sử dụng AI an toàn, hiệu quả trong học tập.</p>
+          <a class="btn btn-primary" href="#tin-hoc-ai">Xem chương trình</a>
+        </div>
+      </article>
+
+      <button class="slider-arrow slider-prev" type="button" aria-label="Ảnh trước">‹</button>
+      <button class="slider-arrow slider-next" type="button" aria-label="Ảnh tiếp theo">›</button>
+
+      <div class="slider-dots" aria-label="Điều hướng ảnh">
+        <button class="slider-dot active" type="button" aria-label="Ảnh 1"></button>
+        <button class="slider-dot" type="button" aria-label="Ảnh 2"></button>
+        <button class="slider-dot" type="button" aria-label="Ảnh 3"></button>
+        <button class="slider-dot" type="button" aria-label="Ảnh 4"></button>
+        <button class="slider-dot" type="button" aria-label="Ảnh 5"></button>
+        <button class="slider-dot" type="button" aria-label="Ảnh 6"></button>
+        <button class="slider-dot" type="button" aria-label="Ảnh 7"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" class="top-videos roby-activity-gallery" aria-label="Video nổi bật ROBY">
+    <div class="container">
+      <div class="top-videos-head">
+        <span class="eyebrow">Video nổi bật</span>
+        <h2>Khám phá ROBY qua hình ảnh thực tế</h2>
+        <p>Khám phá từng mảng hoạt động và chương trình học tại ROBY qua các video trải nghiệm thực tế.</p>
+      </div>
+      <div class="top-videos-grid">
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-gioi-thieu-roby-moi.jpg">
+              <source src="video-gioi-thieu-roby-moi.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Giới thiệu ROBY Education &amp; Technology</h3>
+            <p>Khám phá không gian học tập và thương hiệu ROBY.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-robotics-20261207.jpg">
+              <source src="video-robotics-20261207.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Robotics – Lắp ráp và điều khiển</h3>
+            <p>Học viên thực hành lắp ráp mô hình và điều khiển robot.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-tin-hoc-20261207.jpg">
+              <source src="video-tin-hoc-20261207.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Tin học – Thực hành máy tính</h3>
+            <p>Học viên trực tiếp thực hành kỹ năng Tin học.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-lap-trinh.jpg">
+              <source src="video-lap-trinh.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Lập trình – Tư duy sáng tạo</h3>
+            <p>Khám phá chương trình lập trình dành cho học sinh.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-aiot.jpg">
+              <source src="video-aiot.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>AI – STEM – AIoT</h3>
+            <p>Trải nghiệm công nghệ, cảm biến và ứng dụng AIoT.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-ren-chu.jpg">
+              <source src="video-ren-chu.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Rèn chữ – Tiền tiểu học</h3>
+            <p>Rèn luyện kỹ năng nền tảng trước khi vào lớp 1.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-workshop-roby-20261207.jpg">
+              <source src="video-workshop-roby-20261207.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Workshop – Sự kiện</h3>
+            <p>Những khoảnh khắc trải nghiệm thực tế cùng ROBY.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="thoi-gian">
     <div class="container">
@@ -2957,73 +2999,7 @@
     </div>
   </section>
 
-
-  <section class="section section-soft" id="video">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Video ROBY</span>
-        <h2>Hoạt động và chương trình tại ROBY</h2>
-        <p>Xem nhanh các chương trình nổi bật. Video chỉ tải khi bạn bấm xem để website nhẹ hơn trên điện thoại.</p>
-      </div>
-
-      <div class="video-grid">
-
-        <article class="video-card">
-          <video controls playsinline preload="none" poster="poster-workshop-roby-20261207.jpg">
-            <source src="video-workshop-roby-20261207.mp4" type="video/mp4">
-            Trình duyệt của bạn không hỗ trợ phát video.
-          </video>
-          <div class="video-card-body">
-            <h3>Workshop • Trải nghiệm cùng ROBY</h3>
-            <p>Những khoảnh khắc hoạt động thực tế và trải nghiệm học tập tại ROBY.</p>
-          </div>
-        </article>
-
-        <article class="video-card">
-          <video controls playsinline preload="none" poster="poster-gioi-thieu.jpg">
-            <source src="video-gioi-thieu-roby.mp4" type="video/mp4">
-          </video>
-          <div class="video-card-body">
-            <h3>Giới thiệu ROBY</h3>
-            <p>Giới thiệu tổng quan về ROBY Education & Technology và các chương trình học.</p>
-          </div>
-        </article>
-
-        <article class="video-card">
-          <video controls playsinline preload="none" poster="poster-aiot.jpg">
-            <source src="video-aiot.mp4" type="video/mp4">
-          </video>
-          <div class="video-card-body">
-            <h3>AIoT • Công nghệ</h3>
-            <p>Hoạt động học tập kết hợp AI, IoT, cảm biến và trải nghiệm công nghệ.</p>
-          </div>
-        </article>
-
-        <article class="video-card">
-          <video controls playsinline preload="none" poster="poster-lap-trinh.jpg">
-            <source src="video-lap-trinh.mp4" type="video/mp4">
-          </video>
-          <div class="video-card-body">
-            <h3>Lập trình cuối tuần</h3>
-            <p>Chương trình lập trình dành cho học sinh vào thứ Bảy và Chủ nhật.</p>
-          </div>
-        </article>
-
-        <article class="video-card">
-          <video controls playsinline preload="none" poster="poster-ren-chu.jpg">
-            <source src="video-ren-chu.mp4" type="video/mp4">
-          </video>
-          <div class="video-card-body">
-            <h3>Rèn chữ • Chuẩn bị lớp 1</h3>
-            <p>Rèn chữ đẹp, tư thế, cách cầm bút và kỹ năng nền tảng trước khi vào lớp 1.</p>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-<section class="section" id="lien-he">
+  <section class="section" id="lien-he">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Liên hệ</span>
