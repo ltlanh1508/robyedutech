@@ -1874,7 +1874,15 @@
       }
     }
 
-  </style>
+  
+    /* Activity gallery: consistent cards across all programs */
+    .roby-activity-gallery .top-videos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+    .roby-activity-gallery .top-videos-grid .top-video-card:nth-child(n){min-width:0;max-width:none;width:100%;grid-column:auto}
+    .roby-activity-gallery .top-videos-grid .top-video-card:nth-child(n) .top-video-media{height:auto;min-height:0;max-height:none;aspect-ratio:16/9;background:#101820}
+    .roby-activity-gallery .top-video-media video{width:100%;height:100%;max-height:none;object-fit:contain}
+    @media(max-width:1000px){.roby-activity-gallery .top-videos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.roby-activity-gallery .top-videos-grid{grid-template-columns:1fr;gap:16px}}
+</style>
 
   <!-- Google Analytics 4 (ROBY)
        Thay G-ZQWY24B903 bằng Measurement ID thật trong Google Analytics. -->
@@ -2246,14 +2254,13 @@
   </section>
 
 
-  <section class="top-videos" aria-label="Video nổi bật ROBY">
+  <section class="top-videos roby-activity-gallery" aria-label="Video nổi bật ROBY">
     <div class="container">
       <div class="top-videos-head">
         <span class="eyebrow">Video nổi bật</span>
         <h2>Khám phá ROBY qua hình ảnh thực tế</h2>
-        <p>Không gian ROBY và hoạt động trải nghiệm Robot dành cho các em.</p>
+        <p>Khám phá từng mảng hoạt động và chương trình học tại ROBY qua các video trải nghiệm thực tế.</p>
       </div>
-
       <div class="top-videos-grid">
         <article class="top-video-card">
           <div class="top-video-media">
@@ -2264,20 +2271,85 @@
           </div>
           <div class="top-video-copy">
             <h3>Giới thiệu ROBY Education &amp; Technology</h3>
-            <p>Hình ảnh giới thiệu không gian và thương hiệu ROBY.</p>
+            <p>Khám phá không gian học tập và thương hiệu ROBY.</p>
           </div>
         </article>
 
         <article class="top-video-card">
           <div class="top-video-media">
-            <video controls playsinline preload="none" poster="poster-lop-robot-roby.jpg">
-              <source src="video-lop-robot-roby.mp4" type="video/mp4">
+            <video controls playsinline preload="none" poster="poster-robotics-20261207.jpg">
+              <source src="video-robotics-20261207.mp4" type="video/mp4">
               Trình duyệt của bạn không hỗ trợ phát video.
             </video>
           </div>
           <div class="top-video-copy">
-            <h3>Hình ảnh lớp Robot tại ROBY</h3>
-            <p>Các em thực hành, lắp ráp và trải nghiệm Robot trong lớp học.</p>
+            <h3>Robotics – Lắp ráp và điều khiển</h3>
+            <p>Học viên thực hành lắp ráp mô hình và điều khiển robot.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-tin-hoc-20261207.jpg">
+              <source src="video-tin-hoc-20261207.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Tin học – Thực hành máy tính</h3>
+            <p>Học viên trực tiếp thực hành kỹ năng Tin học.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-lap-trinh.jpg">
+              <source src="video-lap-trinh.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Lập trình – Tư duy sáng tạo</h3>
+            <p>Khám phá chương trình lập trình dành cho học sinh.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-aiot.jpg">
+              <source src="video-aiot.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>AI – STEM – AIoT</h3>
+            <p>Trải nghiệm công nghệ, cảm biến và ứng dụng AIoT.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-ren-chu.jpg">
+              <source src="video-ren-chu.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Rèn chữ – Tiền tiểu học</h3>
+            <p>Rèn luyện kỹ năng nền tảng trước khi vào lớp 1.</p>
+          </div>
+        </article>
+
+        <article class="top-video-card">
+          <div class="top-video-media">
+            <video controls playsinline preload="none" poster="poster-workshop-roby-20261207.jpg">
+              <source src="video-workshop-roby-20261207.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <div class="top-video-copy">
+            <h3>Workshop – Sự kiện</h3>
+            <p>Những khoảnh khắc trải nghiệm thực tế cùng ROBY.</p>
           </div>
         </article>
       </div>
